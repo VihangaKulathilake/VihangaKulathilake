@@ -36,7 +36,7 @@
 <text x="805" y="438" fill="#8b949e" font-family="Arial,sans-serif" font-size="13">41.3%</text>
 <text x="45" y="459" fill="#f0f6fc" font-family="Arial,sans-serif" font-size="13">TypeScript</text>
 <rect x="180" y="447" width="600" height="14" rx="7" fill="#21262d"/>
-<rect x="180" y="447" width="203.9" height="14" rx="7" fill="#58a6ff"/>
+<rect x="180" y="447" width="204.0" height="14" rx="7" fill="#58a6ff"/>
 <text x="805" y="459" fill="#8b949e" font-family="Arial,sans-serif" font-size="13">34.0%</text>
 <text x="45" y="480" fill="#f0f6fc" font-family="Arial,sans-serif" font-size="13">Java</text>
 <rect x="180" y="468" width="600" height="14" rx="7" fill="#21262d"/>
